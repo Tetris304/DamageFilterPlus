@@ -1,0 +1,44 @@
+## Interface: 120000, 110200
+## Title: 流畅战斗文本
+## Notes: 带有自动阈值、治疗模式和超炫特效的清爽战斗文字显示插件
+## Author: Simon & Co.
+## Version: 1.4
+## SavedVariables: DamageFilterFTDB
+## OptionalDeps: LibSharedMedia-3.0
+## IconTexture: 2065604
+
+# --- Core first
+Core.lua
+CoreCombatTextFix.lua
+
+# --- Early bootstrap / events
+Events.lua
+Media.lua
+Profiles.lua
+ProfilesHard.lua
+
+# --- Themes (must load before Options/Healer)
+Themes.lua
+HealerThemeBridge.lua
+
+# --- UI panels
+Options.lua
+HealerOptions.lua
+
+# --- Convenience / UI
+Minimap.lua
+Slash.lua
+SlashThemes.lua
+
+# --- Logic
+AutoThresholds.lua
+ThresholdMonitor.lua
+Combat.lua
+Healer.lua
+
+# --- Rendering
+TextFrames.lua
+UltraFX.lua
+
+# --- Bridges / extras
+BridgeHealer.lua
